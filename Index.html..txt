@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologias</title>
+</head>
+<body>
+    <h1>Tecnologias</h1>
+    <p>Algumas tecnologias que você deve conhecer:</p>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li><a href="https://chat.openai.com" target="_blank">IA</a></li>
+    </ul>
+</body>
+</html>
